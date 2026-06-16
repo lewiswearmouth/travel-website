@@ -46,6 +46,15 @@ export const MODE_STYLES: Record<TransportMode, { label: string; color: string }
 
 export const LOCATIONS: Location[] = [
   {
+    id: "new-york-city",
+    name: "New York City",
+    country: "United States",
+    region: "North America",
+    coords: [-74.006, 40.7128],
+    photos: [],
+    coverPhoto: "/photos/united-states/20260614_032708609_iOS.jpg"
+  },
+  {
     id: "washington-dc",
     name: "Washington, DC",
     country: "United States",
@@ -953,6 +962,7 @@ export const ROUTE_SEGMENTS: RouteSegment[] = [
   { id: "dingle-cliffs-of-moher", origin: "dingle", destination: "cliffs-of-moher", mode: "road" },
   { id: "cliffs-of-moher-dublin", origin: "cliffs-of-moher", destination: "dublin", mode: "road" },
   { id: "dc-baltimore", origin: "washington-dc", destination: "baltimore", mode: "road" },
+  { id: "baltimore-new-york-city", origin: "baltimore", destination: "new-york-city", mode: "road" },
 ];
 
 export const LOCATION_BY_ID = Object.fromEntries(LOCATIONS.map((location) => [location.id, location]));
@@ -967,6 +977,7 @@ export const CITY_RANKING_GROUPS: CityRankingGroup[] = [
       { name: "Buenos Aires", country: "Argentina 🇦🇷" },
       { name: "Hanoi", country: "Vietnam 🇻🇳" },
       { name: "Barcelona", country: "Spain 🇪🇸" },
+      { name: "New York City", country: "USA 🇺🇸" },
       { name: "Edinburgh", country: "Scotland 🏴" },
       { name: "Paris", country: "France 🇫🇷" },
       { name: "Bangkok", country: "Thailand 🇹🇭" },

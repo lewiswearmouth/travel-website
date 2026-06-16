@@ -325,12 +325,6 @@ export default function Home() {
             <div>
               <strong className="text-[#1C2A26]">{LOCATIONS.length}</strong> places
             </div>
-            <div>
-              <strong className="text-[#1C2A26]">
-                {CITY_RANKING_GROUPS.reduce((total, group) => total + group.cities.length, 0)}
-              </strong>{' '}
-              ranked places
-            </div>
           </div>
         </div>
       </header>
