@@ -814,6 +814,10 @@ export const COUNTRY_PHOTO_ALBUMS: Record<string, CountryPhotoAlbum> = {
       { file: "IMG_7907.jpeg", locationId: "baltimore", locationLabel: "Baltimore", caption: "June 2026" },
       { file: "IMG_5973.jpeg", locationId: "baltimore", locationLabel: "Baltimore", caption: "June 2026" },
 
+      { file: "55358783925_5783212ea6_o.jpg", locationId: "nasa-langley", locationLabel: "NASA Langley", caption: "MT Week 1 2026" },
+      { file: "55358521563_3335e30b01_o.jpg", locationId: "nasa-langley", locationLabel: "NASA Langley", caption: "MT Week 1 2026" },
+      { file: "55358561394_6c3fc84750_o.jpg", locationId: "nasa-langley", locationLabel: "NASA Langley", caption: "MT Week 1 2026" },
+
       { file: "IMG_1915.JPG", locationId: "seattle", locationLabel: "Seattle", caption: "April 2025" },
       { file: "IMG_1923.JPG", locationId: "seattle", locationLabel: "Seattle", caption: "April 2025" },
       { file: "IMG_1319.JPG", locationId: "seattle", locationLabel: "Seattle", caption: "April 2025" },

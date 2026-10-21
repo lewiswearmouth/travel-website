@@ -271,6 +271,15 @@ export const LOCATIONS: Location[] = [
     coverPhoto: "/photos/united-states/IMG_5971.jpeg"
   },
   {
+    id: "nasa-langley",
+    name: "NASA Langley",
+    country: "United States",
+    region: "North America",
+    coords: [-76.387, 37.086],
+    photos: [],
+    coverPhoto: "/photos/united-states/55358783925_5783212ea6_o.jpg",
+  },
+  {
     id: "madrid",
     name: "Madrid",
     country: "Spain",
@@ -963,6 +972,7 @@ export const ROUTE_SEGMENTS: RouteSegment[] = [
   { id: "cliffs-of-moher-dublin", origin: "cliffs-of-moher", destination: "dublin", mode: "road" },
   { id: "dc-baltimore", origin: "washington-dc", destination: "baltimore", mode: "road" },
   { id: "baltimore-new-york-city", origin: "baltimore", destination: "new-york-city", mode: "road" },
+  { id: "dc-nasa-langley", origin: "washington-dc", destination: "nasa-langley", mode: "road", month: "June 2026" },
 ];
 
 export const LOCATION_BY_ID = Object.fromEntries(LOCATIONS.map((location) => [location.id, location]));
