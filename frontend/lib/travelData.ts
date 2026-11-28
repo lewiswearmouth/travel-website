@@ -415,6 +415,36 @@ export const LOCATIONS: Location[] = [
     coverPhoto: "/photos/united-kingdom/RemoteMediaFile_6554027_0_2022_04_13_10_45_08.jpg"
   },
   {
+    id: "wrexham",
+    name: "Wrexham",
+    country: "United Kingdom",
+    region: "Europe",
+    coords: [-2.993, 53.046],
+    photos: [],
+    coverPhoto: "/photos/united-kingdom/IMG_0230.JPG",
+    coverCaption: "August 2026"
+  },
+  {
+    id: "snowdonia",
+    name: "Snowdonia",
+    country: "United Kingdom",
+    region: "Europe",
+    coords: [-4.076, 53.0685],
+    photos: [],
+    coverPhoto: "/photos/united-kingdom/IMG_8613.jpg",
+    coverCaption: "August 2026"
+  },
+  {
+    id: "derby",
+    name: "Derby",
+    country: "United Kingdom",
+    region: "Europe",
+    coords: [-1.4767, 52.9225],
+    photos: [],
+    coverPhoto: "/photos/united-kingdom/b1d8cf77-e122-4bc2-a71a-85f066f03f65.jpg",
+    coverCaption: "Summer 2026"
+  },
+  {
     id: "cambridge",
     name: "Cambridge",
     country: "United Kingdom",
